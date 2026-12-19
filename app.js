@@ -76,10 +76,32 @@ for(const [key,label] of [['direct','Buy direct'],['amazon','Buy on Amazon']]){
 function intro(){
  show('<div class=opening><h2>The Little Bucket Series</h2><div class=cast><b></b><b></b><b></b></div><button class=yellow onclick="modal.close()">Let’s explore!</button></div>')
  modal.classList.add('intro')
- const timer=setTimeout(()=>modal.close(),4100)
- modal.addEventListener('close',()=>{clearTimeout(timer);modal.classList.remove('intro')},{once:true})
+ const cast=panel.querySelector('.cast')
+ let timer,finished=false
+ function play(){
+   if(finished||document.hidden)return
+   cast.classList.add('playing')
+   timer=setTimeout(()=>modal.close(),4500)
+ }
+ function visibility(){
+   clearTimeout(timer)
+   if(!document.hidden)play()
+ }
+ modal.addEventListener('close',()=>{
+   finished=true
+   clearTimeout(timer)
+   document.removeEventListener('visibilitychange',visibility)
+   modal.classList.remove('intro')
+ },{once:true})
+ const art=new Image()
+ art.src='stickers.png'
+ Promise.race([art.decode().catch(()=>{}),new Promise(resolve=>setTimeout(resolve,5000))]).then(()=>{
+   if(finished)return
+   document.addEventListener('visibilitychange',visibility)
+   play()
+ })
 }
-try{if(!location.hash&&!sessionStorage.seen&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.seen=1;intro()}}catch{}
+intro()
 function game(){
  show('<h2>Room Rescue</h2><div id=task aria-live=polite>Drag each item home or tap it, then its box.</div><div id=board></div><strong id=points>0 / 11</strong>')
  const board=document.querySelector('#board'),task=document.querySelector('#task')
@@ -166,5 +188,5 @@ const candleButton=document.querySelector('#light')
 candleButton.addEventListener('click',()=>{
  const lit=document.querySelector('#memory').classList.toggle('lit')
  candleButton.setAttribute('aria-pressed',String(lit))
- candleButton.querySelector('.words').textContent=lit?'A light for Renee':'Light a candle for Renee'
+ candleButton.querySelector('.words').textContent=lit?'Lit in memory of Renee':'Light a candle for Renee'
 })
