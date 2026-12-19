@@ -162,3 +162,9 @@ function renderShop(data){
 if(location.protocol==='https:')fetch('https://little-bucket-mary-pope.meztheprod.chatgpt.site/settings',{credentials:'omit'}).then(r=>r.json()).then(renderShop).catch(()=>{})
 
 
+const candleButton=document.querySelector('#light')
+candleButton.addEventListener('click',()=>{
+ const lit=document.querySelector('#memory').classList.toggle('lit')
+ candleButton.setAttribute('aria-pressed',String(lit))
+ candleButton.querySelector('.words').textContent=lit?'A light for Renee':'Light a candle for Renee'
+})
