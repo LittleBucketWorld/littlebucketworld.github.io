@@ -1,0 +1,8 @@
+The Little Bucket Series by Mary’L Pope
+Book pages 10, 11 and 16, family artwork, author portrait, series logo, biography and dedication supplied by the project owner. Original artist credits and publication rights have not been independently verified.
+Panoramic home and playroom illustrations generated with OpenAI ImageGen using the supplied family artwork.
+Fredoka by The Fredoka Project Authors. SIL Open Font License, included in OFL.txt
+https://github.com/google/fonts/tree/main/ofl/fredoka
+Character activities illustrated with OpenAI ImageGen from supplied character references.
+Memorial photograph of Renee LeJean Pope supplied and identified by the project owner. Intro stickers and game background generated using OpenAI ImageGen.
+The favicon and social preview were generated with OpenAI ImageGen using the series design and family reference.

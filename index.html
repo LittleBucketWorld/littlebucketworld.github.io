@@ -1,13 +1,35 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
-<title>Little Bucket World</title>
-<meta name="description" content="Read along with Little Mary, Mommy and Grandma, play Room Rescue and earn your Little Bucket Helper certificate.">
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name="description" content="Read along with Little Mary, Mommy and Grandma, play Room Rescue and earn your Little Bucket Helper certificate.">
 <meta property="og:title" content="The Little Bucket Series | Mary’L Pope">
 <meta property="og:description" content="Join Little Mary for stories, cleanup games and family adventures.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://little-bucket-mary-pope.meztheprod.chatgpt.site/share.jpg">
+<meta property="og:image" content="https://littlebucketworld.github.io/share.jpg">
 <meta property="og:image:alt" content="Little Mary, Mommy and Grandma with the purple heart bucket">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="https://little-bucket-mary-pope.meztheprod.chatgpt.site/favicon.png">
-<meta property="og:url" content="https://littlebucketworld.github.io/">
-<meta http-equiv="refresh" content="0;url=https://little-bucket-mary-pope.meztheprod.chatgpt.site/">
-</head><body><a href="https://little-bucket-mary-pope.meztheprod.chatgpt.site/">Enter Little Bucket World</a></body></html>
+<link rel="icon" type="image/png" href="https://littlebucketworld.github.io/favicon.png"><meta property="og:url" content="https://littlebucketworld.github.io/"><link rel="canonical" href="https://littlebucketworld.github.io/"><title>The Little Bucket Series | Mary’L Pope</title>
+<link rel=stylesheet href=style.css>
+<header><a href="#home" class=brand><img src="logo.webp" alt="The Little Bucket Series"></a>
+<nav><a href="#home">Home</a><a href="#book">The Book</a><a href="#family">Characters</a><a href="#world">Kids’ Zone</a><a href="#author">About Mary</a></nav>
+<button onclick="adults()" class=parent><svg viewBox="0 0 24 24"><path d="M12 21 3 12C-2 5 7 0 12 7 17 0 26 5 21 12Z"/></svg>For Grown-Ups</button></header>
+<main id=home><div id=bubbles></div><article>
+<a class=soon href="#book">★ &nbsp; The book is coming soon!</a><h1>Little Hands.<br><span>Big Dreams.</span></h1>
+<p>Join Little Mary, Mommy, and Grandma as they turn everyday chores into adventures in teamwork, confidence, and care.</p>
+<div class=row><button onclick="reader(0)"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></svg>Peek Inside</button>
+<button class=yellow onclick="location.hash='world'"><svg viewBox="0 0 24 24" style="fill:currentColor"><path d="M6 4L20 12 6 20Z"/></svg>Let’s Play</button></div></article>
+<svg class=wave viewBox="0 0 1440 80" preserveAspectRatio=none><path fill="white" d="M0 42Q160 -9 390 37T900 40T1440 31V80H0Z"/></svg></main>
+<section id=world><h2>Choose Your Adventure</h2><p>Pick a friend and earn a star in each room.</p><div class=friends>
+<button onclick="game()"><b></b>Little Mary<small>Room Rescue</small></button>
+<button onclick="matchGame()"><b></b>Mommy<small>Laundry Match</small></button>
+<button onclick="scrub()"><b></b>Grandma<small>Bubble Countdown</small></button>
+</div><p id=score aria-live=polite></p></section><section id=book><h2>The Little Bucket Series</h2><p>Coming soon from Mary&#8217;L Pope. Explore three pages from the book while you wait.</p><div class=row id=store></div><div id=pages></div></section>
+<section id=play><h2>Little Mary’s Playroom</h2><p>Help Mary put everything away before bedtime.</p><div class=scene><img src=room.png alt="Little Mary in her playroom at sunset"><button class=yellow onclick="game()">Clean the room</button></div></section>
+<section id=family class=split><img src=family.webp alt="Mommy, Little Mary and Grandma"><div><h2>Meet the Family</h2><details open><summary>Little Mary</summary>Mary has a big question. Can little hands make a big difference? She’s ready to try, one toy at a time.</details><details><summary>Mommy</summary>Mommy runs a cleaning business. At home, she shows Mary how to smooth a blanket and tuck in the corners.</details><details><summary>Grandma</summary>Grandma makes sure everyone knows which jobs belong to grown-ups. She’s always ready to cheer Mary on.</details></div></section>
+<section class=split id=author><img src=mary.webp alt="Mary’L Pope"><div><h2>Mary’L Pope</h2><p>Mary’L is a mother, author, and founder of Mary Had a Little Bucket Solution LLC. Inspired by her family and her work in professional cleaning, she created The Little Bucket Series to help children discover what they can do for themselves and for each other.</p><button onclick="dedication()">Read the Dedication</button><a href="#memory" style="display:block;margin-top:24px">In memory of Renee LeJean Pope</a></div></section>
+<section id=memory><img src=renee.jpeg alt="Renee LeJean Pope"><p>In loving memory of</p><h2>Renee LeJean Pope</h2><p>“In loving memory of my mother, Renee LeJean Pope, whose love and lessons will live on through generations.”</p><strong>With love, Mary’L Pope</strong></section><footer><button onclick="intro()">Replay intro</button>The Little Bucket Series by Mary’L Pope · <a href="#home">Back to top</a> · <a href="credits.txt">Credits</a></footer>
+<dialog aria-label="Little Bucket activities"><button class=close aria-label="Close" onclick="this.parentNode.close()">×</button><div id=panel></div></dialog>
+<script src=shop.js></script><script src=app.js></script></html>
+
+
+
+
+
+
