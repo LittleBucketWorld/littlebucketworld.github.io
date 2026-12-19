@@ -7,3 +7,4 @@ Character activities illustrated with OpenAI ImageGen from supplied character re
 Memorial photograph of Renee LeJean Pope supplied and identified by the project owner. Intro stickers and game background generated using OpenAI ImageGen.
 The favicon and social preview were generated with OpenAI ImageGen using the series design and family reference.
 Memorial sky generated with OpenAI ImageGen.
+The upright cloud portrait is an AI-assisted interpretation of the original family photograph.

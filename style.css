@@ -40,3 +40,6 @@ blockquote{font:italic clamp(20px,1.65vw,27px)/1.55 Georgia,serif;margin:16px au
 @media(max-width:760px){#memory{padding:70px 6% 95px;background-position:center}.tribute{display:block}.keepsake{width:52%;max-width:240px;margin:0 auto 44px}#memory h2{font-size:clamp(35px,9vw,48px)}.remembrance{font-size:13px}blockquote{font-size:19px}.letter:before{content:'';position:absolute;inset:-18% -14%;background:radial-gradient(ellipse,#251044bf,transparent 72%);z-index:-1}}
 
 #memory{background-size:100% 100%}@media(max-width:760px){#memory{background-size:cover;background-position:92% center}}
+#memory .cloudPortrait img{width:115%;height:auto;border:0;border-radius:0;display:block;margin-left:-6%;filter:drop-shadow(0 0 23px #ffe1b782);mask-image:linear-gradient(black 90%,transparent)}
+@media(max-width:760px){.cloudPortrait{width:min(70%,290px);margin:0 auto 15px}#memory{padding-top:42px}}
+.cloudPortrait{filter:drop-shadow(0 0 22px #ffecbb77)}#memory .cloudPortrait img{filter:none}
