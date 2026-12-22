@@ -59,3 +59,4 @@ blockquote{font:italic clamp(20px,1.65vw,27px)/1.55 Georgia,serif;margin:16px au
 @media(max-width:760px){#memory{padding:36px 5% 58px}.cloudPortrait{width:min(60vw,26svh,240px);margin-bottom:14px}#memory h2{font-size:clamp(29px,8vw,40px);margin:10px auto}blockquote{font-size:clamp(17px,4.7vw,20px);line-height:1.4;margin:12px auto}.signature{font-size:18px}#light{margin-top:48px;width:min(100%,320px);gap:12px}#light .words{font-size:18px;padding:15px 8px}#light .candle{height:58px}}
 @media(prefers-reduced-motion:reduce){#memory.lit #light .candle:after{animation:none!important}}
 #light{-webkit-tap-highlight-color:transparent;touch-action:manipulation}#light:focus-visible{outline:3px solid white;outline-offset:6px}
+footer .login{display:inline-flex;align-items:center;flex-direction:column;margin:0 auto 20px;gap:6px}footer .login img{border-radius:18px}footer .login span{font-size:16px;color:#6330ac}footer .login:hover span{text-decoration:underline}
