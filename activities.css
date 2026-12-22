@@ -1,0 +1,11 @@
+.bonus{width:min(580px,96vw);padding:54px 20px 32px;overflow-wrap:anywhere}
+.bonus p{font-size:20px;margin:18px auto;max-width:100%}
+.choices,.gameList{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.choices button,.gameList button{justify-content:center;min-width:0;overflow-wrap:anywhere;border-radius:18px;padding:15px;font-size:18px}
+.choices button:disabled{background:#e9defb;color:#533474;box-shadow:none}
+.pairs{grid-template-columns:repeat(3,1fr)}.pairs button{padding:8px;min-height:72px;font-size:20px}
+.gameList button{display:block}.gameList small{display:block;font-weight:400}.moreTitle{margin:36px auto 20px;font-size:32px}
+article h1{overflow-wrap:anywhere}article{max-width:43%}main{height:auto;min-height:max(490px,43vw)}@media(max-width:800px){article{max-width:96%}main{min-height:0}}
+main:has(.ownerHero){background:#f6eeff}.ownerHero{position:absolute;right:0;bottom:0;width:62%;height:100%;mask-image:linear-gradient(90deg,transparent,#000 22%)}
+article{overflow-wrap:anywhere;padding-block:16px}
+@media(max-width:800px){.ownerHero{width:100%;height:65vw;mask-image:linear-gradient(transparent,#000 12%)}article{padding-block:0}}

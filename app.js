@@ -168,7 +168,7 @@ function game(){
  }
  })
 }
-function renderShop(data){
+function renderShop(data){applyExtras(data.extra);
  const header=document.querySelector('#book h2'),description=document.querySelector('#book p'),notice=document.querySelector('.soon')
  if(data.title)header.textContent=data.title
  if(data.description)description.textContent=data.description
@@ -190,3 +190,4 @@ candleButton.addEventListener('click',()=>{
  candleButton.setAttribute('aria-pressed',String(lit))
  candleButton.querySelector('.words').textContent=lit?'Lit in memory of Renee':'Light a candle for Renee'
 })
+

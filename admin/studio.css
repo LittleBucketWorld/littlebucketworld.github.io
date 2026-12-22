@@ -1,0 +1,17 @@
+form.unlocked{max-width:900px;margin:12px auto;padding:clamp(14px,4vw,36px)}
+.unlocked>img{width:100px}
+.tabs,.tools,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+.tabs{margin:20px auto}.tabs button,.tools button{margin:0;padding:10px 15px;font-size:16px;background:#f1eaff;color:#552396;box-shadow:none}
+.tabs .active{background:#692ac3;color:white}
+.actions{position:sticky;bottom:0;background:#fff;border-top:1px solid #e5deef;padding:15px 0;margin-top:24px;z-index:2}
+.actions button,.actions a,.actions output{margin:0;font-size:16px}.actions button{padding:12px 18px}
+.actions output{width:100%}.actions output:empty{display:none}
+#fields h3{font-size:24px;margin:20px 0 8px}
+.box{padding:16px;border:1px solid #e5daf7;border-radius:20px;margin:16px 0;min-width:0}
+.box h3{margin-top:0!important}.box input,.box textarea{background:#faf8ff;min-width:0}
+.box img{width:100%;max-height:230px;border-radius:12px;object-fit:cover;background:#f5eeff}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+select{font:inherit;padding:10px;width:100%;border-radius:10px}
+input[type=checkbox]{display:inline;width:auto;margin-right:10px}input[type=file]{font-size:14px;padding:8px}
+.tools{justify-content:start}.tools button:last-child{color:#99274e}
+button:disabled{opacity:.55}small{display:block;margin:10px 0}#fields textarea{height:135px}
